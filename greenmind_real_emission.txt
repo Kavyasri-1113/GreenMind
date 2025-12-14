@@ -1,0 +1,6 @@
+🌿 GreenMind Real CO₂ Emission Report
+CPU Energy (J): 459.403
+DRAM Energy (J): 0.000
+GPU Energy (J): 15.141
+Total Energy (J): 474.544
+Estimated CO₂ (kg): 0.000131923
